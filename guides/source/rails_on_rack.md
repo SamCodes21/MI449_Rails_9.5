@@ -397,7 +397,7 @@ module RackMiddleware
 end
 ```
 
-### Adding custom middleware to the stack
+### Adding Custom Middleware to the Stack
 
 Custom middleware can be added in `application.rb`
 
