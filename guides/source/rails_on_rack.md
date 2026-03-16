@@ -54,13 +54,13 @@ Action Dispatcher Middleware Stack
 
 ### Inspecting the Middleware Stack
 
-View the middleware stack in use by running:
+View the middleware stack by running:
 
 ```bash
 $ bin/rails middleware
 ```
 
-Here's an example from a freshly generated Rails 8 app:
+Here's an example from a freshly generated Rails app:
 
 ```ruby
 use ActionDispatch::HostAuthorization
